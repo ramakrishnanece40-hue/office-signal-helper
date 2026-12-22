@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0B1220</color>
+    <color name="surface_card">#131E33</color>
+    <color name="surface_card_alt">#1A2842</color>
+    <color name="stroke_subtle">#253657</color>
+    <color name="accent_teal">#14B8A6</color>
+    <color name="accent_blue">#38BDF8</color>
+    <color name="status_good">#22C55E</color>
+    <color name="status_fair">#F59E0B</color>
+    <color name="status_weak">#EF4444</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="chip_bg">#1E293B</color>
+</resources>

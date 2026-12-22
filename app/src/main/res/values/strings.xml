@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Office Signal Helper</string>
+    <string name="nav_signal">Live Signal</string>
+    <string name="nav_speed">Speed &amp; Ping</string>
+    <string name="nav_mapper">Office Map</string>
+    <string name="nav_fix">Fix Guide</string>
+</resources>
